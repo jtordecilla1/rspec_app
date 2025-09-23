@@ -1,0 +1,72 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://imdb.iamidiotareyoutoo.com/search?q=Spiderman
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Host:
+      - imdb.iamidiotareyoutoo.com
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 19 Sep 2025 15:21:46 GMT
+      Content-Type:
+      - application/json; charset=UTF-8
+      Content-Length:
+      - '3533'
+      Connection:
+      - keep-alive
+      Access-Control-Allow-Methods:
+      - POST, GET, OPTIONS
+      Access-Control-Allow-Origin:
+      - "*"
+      Alt-Svc:
+      - h3=":443"; ma=86400
+      Cache-Control:
+      - max-age=604800
+      Vary:
+      - Accept-Encoding
+      - Accept-Encoding
+      Cf-Cache-Status:
+      - DYNAMIC
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dPKFMeFcZlqRsbf9Ka05oEmjCPcMoOlbklayMaU%2BppSiaeIM2hUqVZT4XtCq9iQ0faOnXn1NzYH5kLMhlOFRSqKgxtLdYpatZ%2BZhrIUuhtkmftJC3DWgY%2B5Q"}]}'
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - 981a13217d52d061-MIA
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ok":true,"description":[{"#TITLE":"Spider-Man","#YEAR":2002,"#IMDB_ID":"tt0145487","#RANK":622,"#ACTORS":"Tobey
+        Maguire, Kirsten Dunst","#AKA":"Spider-Man (2002) ","#IMDB_URL":"https://imdb.com/title/tt0145487","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt0145487","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BZWM0OWVmNTEtNWVkOS00MzgyLTkyMzgtMmE2ZTZiNjY4MmFiXkEyXkFqcGc@._V1_.jpg","photo_width":511,"photo_height":755},{"#TITLE":"Spiderman
+        the Verse","#YEAR":2019,"#IMDB_ID":"tt12122034","#RANK":51607,"#ACTORS":"Brandon
+        Glasco, Joshua Gray","#AKA":"Spiderman the Verse (2019) ","#IMDB_URL":"https://imdb.com/title/tt12122034","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt12122034","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BNDBjNWY3OWYtMjk2ZS00NjA2LWE0NzAtOWQxNzBhNjZlMGYyXkEyXkFqcGc@._V1_.jpg","photo_width":679,"photo_height":960},{"#TITLE":"The
+        Amazing Spider-Man","#YEAR":2012,"#IMDB_ID":"tt0948470","#RANK":1253,"#ACTORS":"Andrew
+        Garfield, Emma Stone","#AKA":"The Amazing Spider-Man (2012) ","#IMDB_URL":"https://imdb.com/title/tt0948470","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt0948470","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BMjMyOTM4MDMxNV5BMl5BanBnXkFtZTcwNjIyNzExOA@@._V1_.jpg","photo_width":1381,"photo_height":2048},{"#TITLE":"Spider-Man:
+        Brand New Day","#YEAR":2026,"#IMDB_ID":"tt22084616","#RANK":405,"#ACTORS":"Mark
+        Ruffalo, Tom Holland","#AKA":"Spider-Man: Brand New Day (2026) ","#IMDB_URL":"https://imdb.com/title/tt22084616","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt22084616","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BMTJhZGE3NmYtYTg0Ny00MWUzLWE0MmUtYTZjYTg1ZjVlMWRkXkEyXkFqcGc@._V1_.jpg","photo_width":960,"photo_height":1200},{"#TITLE":"Italian
+        Spiderman","#YEAR":2007,"#IMDB_ID":"tt2705436","#RANK":69952,"#ACTORS":"David
+        Ashby, Chris Asimos","#AKA":"Italian Spiderman (2007) ","#IMDB_URL":"https://imdb.com/title/tt2705436","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt2705436","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BYWNiMmNlNmQtZTI2MS00MzAxLTgxM2QtNDY3ZGQxNDMwZDgzXkEyXkFqcGc@._V1_.jpg","photo_width":706,"photo_height":1000},{"#TITLE":"Spider-Man:
+        No Way Home","#YEAR":2021,"#IMDB_ID":"tt10872600","#RANK":580,"#ACTORS":"Tom
+        Holland, Zendaya","#AKA":"Spider-Man: No Way Home (2021) ","#IMDB_URL":"https://imdb.com/title/tt10872600","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt10872600","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_.jpg","photo_width":1400,"photo_height":2100},{"#TITLE":"Spider-Man:
+        Across the Spider-Verse","#YEAR":2023,"#IMDB_ID":"tt9362722","#RANK":609,"#ACTORS":"Shameik
+        Moore, Hailee Steinfeld","#AKA":"Spider-Man: Across the Spider-Verse (2023)
+        ","#IMDB_URL":"https://imdb.com/title/tt9362722","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt9362722","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_.jpg","photo_width":1299,"photo_height":1929},{"#TITLE":"The
+        Amazing Spider-Man 2","#YEAR":2014,"#IMDB_ID":"tt1872181","#RANK":1937,"#ACTORS":"Andrew
+        Garfield, Emma Stone","#AKA":"The Amazing Spider-Man 2 (2014) ","#IMDB_URL":"https://imdb.com/title/tt1872181","#IMDB_IV":"https://IMDb.iamidiotareyoutoo.com/title/tt1872181","#IMG_POSTER":"https://m.media-amazon.com/images/M/MV5BOTA5NDYxNTg0OV5BMl5BanBnXkFtZTgwODE5NzU1MTE@._V1_.jpg","photo_width":2025,"photo_height":3000}],"error_code":200}'
+  recorded_at: Fri, 19 Sep 2025 15:21:46 GMT
+recorded_with: VCR 6.3.1
