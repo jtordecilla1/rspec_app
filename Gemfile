@@ -62,5 +62,5 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
   gem "vcr", "~> 6.0"
-  gem "rack-test", "~> 1.1.0"
+  gem "rack-test", "~> 2.2.0"
 end
